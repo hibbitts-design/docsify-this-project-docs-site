@@ -2,6 +2,7 @@
 - Getting Started
   - [Your First Site](getting-started/your-first-site.md)
   - [Choosing a Site Kind](getting-started/site-kinds.md)
+  - [How It Works](getting-started/how-it-works.md)
 - Guides
   - [Publishing Your Site](guides/publishing.md)
   - [Updating a Published Site](guides/updating.md)
